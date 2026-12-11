@@ -101,7 +101,8 @@
   --border: oklch(0.929 0.013 255.508);
   --input: oklch(0.929 0.013 255.508);
   --ring: oklch(0.511 0.262 276.966);
-  --shadow-card: 0 1px 2px oklch(0.208 0.042 265.755 / 6%), 0 8px 24px -12px oklch(0.208 0.042 265.755 / 12%);
+  --shadow-card:
+    0 1px 2px oklch(0.208 0.042 265.755 / 6%), 0 8px 24px -12px oklch(0.208 0.042 265.755 / 12%);
   --gradient-hero: radial-gradient(60% 50% at 50% 0%, oklch(0.962 0.018 272.314), transparent);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
@@ -166,7 +167,19 @@
 }
 
 @media print {
-  body * { visibility: hidden; }
-  #resume-print, #resume-print * { visibility: visible; }
-  #resume-print { position: absolute; inset: 0; padding: 0; border: 0; box-shadow: none; font-family: Arial, Helvetica, sans-serif; }
+  body * {
+    visibility: hidden;
+  }
+  #resume-print,
+  #resume-print * {
+    visibility: visible;
+  }
+  #resume-print {
+    position: absolute;
+    inset: 0;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+    font-family: Arial, Helvetica, sans-serif;
+  }
 }

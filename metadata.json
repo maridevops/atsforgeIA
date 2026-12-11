@@ -1,0 +1,6 @@
+{
+  "name": "ATSForge",
+  "description": "AI ATS resume optimizer and career kit builder powered by Google Gemini and automated Stripe one-time USD payments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

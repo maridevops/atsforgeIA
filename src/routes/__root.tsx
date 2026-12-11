@@ -82,20 +82,31 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "ATSForge — AI ATS Resume & Career Kit Builder" },
-      { name: "description", content: "Beat the ATS. Get an ATS-optimized resume, cover letter, portfolio and interview prep in minutes." },
+      {
+        name: "description",
+        content:
+          "Beat the ATS. Get an ATS-optimized resume, cover letter, portfolio and interview prep in minutes.",
+      },
       { name: "author", content: "Lovable" },
       { property: "og:title", content: "ATSForge — AI ATS Resume & Career Kit Builder" },
-      { property: "og:description", content: "Beat the ATS. Get an ATS-optimized resume, cover letter, portfolio and interview prep in minutes." },
+      {
+        property: "og:description",
+        content:
+          "Beat the ATS. Get an ATS-optimized resume, cover letter, portfolio and interview prep in minutes.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-          ],
+    ],
     links: [
       {
         rel: "stylesheet",
         href: appCss,
       },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" },
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap",
+      },
       { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
     ],
   }),

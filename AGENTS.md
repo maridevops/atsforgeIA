@@ -1,4 +1,5 @@
 <!-- LOVABLE:BEGIN -->
+
 > [!IMPORTANT]
 > This project is connected to [Lovable](https://lovable.dev). Avoid rewriting
 > published git history — force pushing, or rebasing/amending/squashing commits
@@ -27,9 +28,11 @@ use the editor.
   `LOVABLE_API_KEY`. When Lovable does not provide one, users can bring their
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
+
 <!-- LOVABLE:END -->
 
 ## ATSForge
+
 - AI calls go through `@lovable.dev/ai-gateway` (Responses surface, strict JSON schema) in the streaming server route `src/routes/api/generate.ts`; streaming avoids request timeouts on long generations.
 - Generation is split into a free part (score, keywords, resume) and a premium part generated only when a paid tab is unlocked, to save AI cost.
 - Tier rules and prices live in `src/lib/atsforge.ts`; `VITE_DEMO_MODE=false` turns off demo unlock.
